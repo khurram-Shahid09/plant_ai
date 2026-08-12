@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+Pillow
+torch
+torchvision
+transformers
+huggingface_hub
+streamlit
+requests

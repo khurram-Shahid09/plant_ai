@@ -1,0 +1,18 @@
+{
+    "Tomato": {"type": "Vegetable Crop", "urdu_name": "ٹماٹر"},
+    "Potato": {"type": "Vegetable Crop", "urdu_name": "آلو"},
+    "Apple": {"type": "Fruit Crop", "urdu_name": "سیب"},
+    "Grape": {"type": "Fruit Crop", "urdu_name": "انگور"},
+    "Corn (Maize)": {"type": "Cereal Crop", "urdu_name": "مکئی"},
+    "Corn": {"type": "Cereal Crop", "urdu_name": "مکئی"},
+    "Blueberry": {"type": "Fruit Crop", "urdu_name": "نیل بیری"},
+    "Cherry": {"type": "Fruit Crop", "urdu_name": "چیری"},
+    "Peach": {"type": "Fruit Crop", "urdu_name": "آڑو"},
+    "Pepper, Bell": {"type": "Vegetable Crop", "urdu_name": "شملہ مرچ"},
+    "Pepper Bell": {"type": "Vegetable Crop", "urdu_name": "شملہ مرچ"},
+    "Strawberry": {"type": "Fruit Crop", "urdu_name": "اسٹرابیری"},
+    "Squash": {"type": "Vegetable Crop", "urdu_name": "کدو / گھیا"},
+    "Raspberry": {"type": "Fruit Crop", "urdu_name": "رس بھری"},
+    "Soybean": {"type": "Legume Crop", "urdu_name": "سویابین"},
+    "Orange": {"type": "Fruit Crop", "urdu_name": "مالٹا / سنگترہ"}
+}
